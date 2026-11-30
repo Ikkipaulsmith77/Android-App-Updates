@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
+  "versionCode": 5,
+  "versionName": "0.4.1",
   "apkUrl": "https://raw.githubusercontent.com/Ikkipaulsmith77/Android-App-Updates/main/english-learning-archive/app-release.apk",
-  "sha256": "9fa69f50e4ad9c0abf3cac235550df5adec29cde25513df3656bff76992ddfc4",
-  "releaseNotes": "Refactorización interna: separación de pantallas, navegación y capa de datos. Sin cambios intencionales en la interfaz ni en el comportamiento"
+  "sha256": "1f1476cb6434400a3de065359c6b850a1c474cd34e0d3d0acc6af37382a891a8",
+  "releaseNotes": "Prueba visual: cambio del color de fondo global a verde petróleo oscuro (#142B2A). Sin otros cambios de interfaz ni comportamiento."
 }
