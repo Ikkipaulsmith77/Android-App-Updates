@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "0.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/Ikkipaulsmith77/Android-App-Updates/main/english-learning-archive/app-release.apk",
+  "sha256": "b2898597b6582407551f10f8d9c279be0fe6683e30bedefe6c67c7d9ccbb09a9",
+  "releaseNotes": "Primera publicación OTA con firma permanente. Incluye comprobación de actualizaciones, descarga y verificación SHA-256."
+}
