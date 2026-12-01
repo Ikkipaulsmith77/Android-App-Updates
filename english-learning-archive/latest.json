@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.1",
+  "versionCode": 6,
+  "versionName": "0.4.2",
   "apkUrl": "https://raw.githubusercontent.com/Ikkipaulsmith77/Android-App-Updates/main/english-learning-archive/app-release.apk",
-  "sha256": "1f1476cb6434400a3de065359c6b850a1c474cd34e0d3d0acc6af37382a891a8",
-  "releaseNotes": "Prueba visual: cambio del color de fondo global a verde petróleo oscuro (#142B2A). Sin otros cambios de interfaz ni comportamiento."
+  "sha256": "141f16edd316dd0d48dbcfbe3ad0f29693ffbf1dd1c6c142a71308bca87c21e7",
+  "releaseNotes": "Rediseño visual del Learning Log: fondo azul noche, acento violeta y ocho tarjetas de categorías con fondos oscuros teñidos, bordes de color y navegación semanal."
 }
